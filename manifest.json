@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Vakya DSL Extension",
+  "version": "1.0",
+  "description": "Convert custom DSL into research prompts using Vakya.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_icon": {
+      "48": "icons/icon48.png"
+    },
+    "default_title": "Vakya"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["Vakya.js", "Vakya.wasm"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "icons": {
+    "48": "icons/icon48.png"
+  }
+}

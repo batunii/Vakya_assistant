@@ -1,0 +1,28 @@
+#vakya-btn,
+#vakya-undo {
+  position: absolute;
+  background: #007bff;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-family: sans-serif;
+  cursor: pointer;
+  z-index: 9999;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+#vakya-undo {
+  background: #28a745;
+}
+
+.vakya-error {
+  position: fixed;
+  bottom: 150px;
+  right: 30px;
+  background: red;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  z-index: 9999;
+}
